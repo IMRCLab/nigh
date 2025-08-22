@@ -38,6 +38,7 @@
 #define NIGH_IMPL_LOCKED_NEAREST_HPP
 
 #include <shared_mutex>
+#include <mutex>
 #include <vector>
 
 namespace unc::robotics::nigh::impl {
